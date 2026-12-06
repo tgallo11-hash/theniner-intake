@@ -19,4 +19,4 @@ The second approach reduced this backtest's error by about 110 students. The res
 
 Run `python analyze.py` to recalculate the totals, yields, and forecast errors. Run `python analyze.py --chart` with Matplotlib installed to regenerate the chart. The [input CSV](admissions.csv) transcribes Section C1 from the university's reports. Yield is enrolled divided by admitted. Address groups follow the source's known physical address at application and should not be read as tuition-residency classifications.
 
-Source: UNC Charlotte's [Common Data Set archive](https://ir.charlotte.edu/home/common-data-set/), Section C1 of the [2023–24](https://ir.charlotte.edu/wp-content/uploads/sites/871/2024/06/CDS_2023-2024.pdf), [2024–25](https://ir.charlotte.edu/wp-content/uploads/sites/871/2025/03/CDS_2024-2025.pdf), and [2025–26](https://ir.charlotte.edu/wp-content/uploads/sites/871/2026/10/CDS-2025-26.pdf) reports.
+Source: UNC Charlotte's [Common Data Set archive](https://ir.charlotte.edu/home/common-data-set/), Section C1 of the [2023–24](https://ir.charlotte.edu/wp-content/uploads/sites/871/2024/06/CDS_2023-2024.pdf) 
